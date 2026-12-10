@@ -1,0 +1,25 @@
+<additional>
+    <!-- Renault Zoe: Bateria de ~52 kWh -->
+    <vType id="ev_zoe" vClass="passenger" emissionClass="Energy/unknown">
+        <param key="has.battery.device" value="true"/>
+        <param key="device.battery.capacity" value="52000"/>
+        <!-- chargeLevel inicial padrão (será sobrescrito pelo TraCI de qualquer forma) -->
+        <param key="device.battery.chargeLevel" value="26000"/>
+    </vType>
+
+    <!-- VW ID.3: Bateria de ~58 kWh -->
+    <vType id="ev_id3" vClass="passenger" emissionClass="Energy/unknown">
+        <param key="has.battery.device" value="true"/>
+        <param key="device.battery.capacity" value="58000"/>
+        <param key="device.battery.chargeLevel" value="29000"/>
+    </vType>
+
+    <!-- Tesla Model S: Bateria de ~100 kWh -->
+    <vType id="ev_tesla" vClass="passenger" emissionClass="Energy/unknown">
+        <param key="has.battery.device" value="true"/>
+        <param key="device.battery.capacity" value="100000"/>
+        <param key="device.battery.chargeLevel" value="50000"/>
+    </vType>
+
+    <vType id="carro_comum" vClass="passenger"/>
+</additional>

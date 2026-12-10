@@ -1,0 +1,8 @@
+eclipse-sumo==1.29.0
+traci==1.29.0
+pandas
+matplotlib
+numpy
+networkx
+lxml
+pytest

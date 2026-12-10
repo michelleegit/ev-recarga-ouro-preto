@@ -1,0 +1,110 @@
+<additional>
+    <parkingArea id="park_0" lane="115018787_0" startPos="0.0" endPos="16.0" roadsideCapacity="5">
+        <param key="name" value="Posto park_0"/>
+    </parkingArea>
+    <chargingStation id="cs_park_0" lane="115018787_0" startPos="0.0" endPos="16.0" power="500000" efficiency="0.95">
+        <param key="name" value="Charger park_0"/>
+    </chargingStation>
+    <parkingArea id="park_1" lane="191983172_0" startPos="0.0" endPos="16.0" roadsideCapacity="5">
+        <param key="name" value="Posto park_1"/>
+    </parkingArea>
+    <chargingStation id="cs_park_1" lane="191983172_0" startPos="0.0" endPos="16.0" power="500000" efficiency="0.95">
+        <param key="name" value="Charger park_1"/>
+    </chargingStation>
+    <parkingArea id="park_2" lane="114992222#3_0" startPos="0.0" endPos="16.0" roadsideCapacity="5">
+        <param key="name" value="Posto park_2"/>
+    </parkingArea>
+    <chargingStation id="cs_park_2" lane="114992222#3_0" startPos="0.0" endPos="16.0" power="500000" efficiency="0.95">
+        <param key="name" value="Charger park_2"/>
+    </chargingStation>
+    <parkingArea id="park_3" lane="32827034_0" startPos="0.0" endPos="16.0" roadsideCapacity="5">
+        <param key="name" value="Posto park_3"/>
+    </parkingArea>
+    <chargingStation id="cs_park_3" lane="32827034_0" startPos="0.0" endPos="16.0" power="500000" efficiency="0.95">
+        <param key="name" value="Charger park_3"/>
+    </chargingStation>
+    <parkingArea id="park_4" lane="195322055_0" startPos="0.0" endPos="16.0" roadsideCapacity="5">
+        <param key="name" value="Posto park_4"/>
+    </parkingArea>
+    <chargingStation id="cs_park_4" lane="195322055_0" startPos="0.0" endPos="16.0" power="500000" efficiency="0.95">
+        <param key="name" value="Charger park_4"/>
+    </chargingStation>
+    <parkingArea id="park_5" lane="385834582#0_0" startPos="0.0" endPos="16.0" roadsideCapacity="5">
+        <param key="name" value="Posto park_5"/>
+    </parkingArea>
+    <chargingStation id="cs_park_5" lane="385834582#0_0" startPos="0.0" endPos="16.0" power="500000" efficiency="0.95">
+        <param key="name" value="Charger park_5"/>
+    </chargingStation>
+    <parkingArea id="park_6" lane="191983165_0" startPos="0.0" endPos="16.0" roadsideCapacity="5">
+        <param key="name" value="Posto park_6"/>
+    </parkingArea>
+    <chargingStation id="cs_park_6" lane="191983165_0" startPos="0.0" endPos="16.0" power="500000" efficiency="0.95">
+        <param key="name" value="Charger park_6"/>
+    </chargingStation>
+    <parkingArea id="park_7" lane="385872864#0_0" startPos="0.0" endPos="16.0" roadsideCapacity="5">
+        <param key="name" value="Posto park_7"/>
+    </parkingArea>
+    <chargingStation id="cs_park_7" lane="385872864#0_0" startPos="0.0" endPos="16.0" power="500000" efficiency="0.95">
+        <param key="name" value="Charger park_7"/>
+    </chargingStation>
+    <parkingArea id="park_8" lane="194639482#4_0" startPos="0.0" endPos="16.0" roadsideCapacity="5">
+        <param key="name" value="Posto park_8"/>
+    </parkingArea>
+    <chargingStation id="cs_park_8" lane="194639482#4_0" startPos="0.0" endPos="16.0" power="500000" efficiency="0.95">
+        <param key="name" value="Charger park_8"/>
+    </chargingStation>
+    <parkingArea id="park_9" lane="385834582#1_0" startPos="0.0" endPos="16.0" roadsideCapacity="5">
+        <param key="name" value="Posto park_9"/>
+    </parkingArea>
+    <chargingStation id="cs_park_9" lane="385834582#1_0" startPos="0.0" endPos="16.0" power="500000" efficiency="0.95">
+        <param key="name" value="Charger park_9"/>
+    </chargingStation>
+    <parkingArea id="park_10" lane="385872864#2_0" startPos="0.0" endPos="16.0" roadsideCapacity="5">
+        <param key="name" value="Posto park_10"/>
+    </parkingArea>
+    <chargingStation id="cs_park_10" lane="385872864#2_0" startPos="0.0" endPos="16.0" power="500000" efficiency="0.95">
+        <param key="name" value="Charger park_10"/>
+    </chargingStation>
+    <parkingArea id="park_11" lane="194005721#2_0" startPos="0.0" endPos="16.0" roadsideCapacity="5">
+        <param key="name" value="Posto park_11"/>
+    </parkingArea>
+    <chargingStation id="cs_park_11" lane="194005721#2_0" startPos="0.0" endPos="16.0" power="500000" efficiency="0.95">
+        <param key="name" value="Charger park_11"/>
+    </chargingStation>
+    <parkingArea id="park_12" lane="298631155#3_0" startPos="0.0" endPos="16.0" roadsideCapacity="5">
+        <param key="name" value="Posto park_12"/>
+    </parkingArea>
+    <chargingStation id="cs_park_12" lane="298631155#3_0" startPos="0.0" endPos="16.0" power="500000" efficiency="0.95">
+        <param key="name" value="Charger park_12"/>
+    </chargingStation>
+    <parkingArea id="park_13" lane="385834585#0_0" startPos="0.0" endPos="16.0" roadsideCapacity="5">
+        <param key="name" value="Posto park_13"/>
+    </parkingArea>
+    <chargingStation id="cs_park_13" lane="385834585#0_0" startPos="0.0" endPos="16.0" power="500000" efficiency="0.95">
+        <param key="name" value="Charger park_13"/>
+    </chargingStation>
+    <parkingArea id="park_14" lane="114992222#6_0" startPos="0.0" endPos="16.0" roadsideCapacity="5">
+        <param key="name" value="Posto park_14"/>
+    </parkingArea>
+    <chargingStation id="cs_park_14" lane="114992222#6_0" startPos="0.0" endPos="16.0" power="500000" efficiency="0.95">
+        <param key="name" value="Charger park_14"/>
+    </chargingStation>
+    <parkingArea id="park_15" lane="115018789_0" startPos="0.0" endPos="16.0" roadsideCapacity="5">
+        <param key="name" value="Posto park_15"/>
+    </parkingArea>
+    <chargingStation id="cs_park_15" lane="115018789_0" startPos="0.0" endPos="16.0" power="500000" efficiency="0.95">
+        <param key="name" value="Charger park_15"/>
+    </chargingStation>
+    <parkingArea id="park_16" lane="385872864#1_0" startPos="0.0" endPos="16.0" roadsideCapacity="5">
+        <param key="name" value="Posto park_16"/>
+    </parkingArea>
+    <chargingStation id="cs_park_16" lane="385872864#1_0" startPos="0.0" endPos="16.0" power="500000" efficiency="0.95">
+        <param key="name" value="Charger park_16"/>
+    </chargingStation>
+    <parkingArea id="park_17" lane="385872864#4_0" startPos="0.0" endPos="16.0" roadsideCapacity="5">
+        <param key="name" value="Posto park_17"/>
+    </parkingArea>
+    <chargingStation id="cs_park_17" lane="385872864#4_0" startPos="0.0" endPos="16.0" power="500000" efficiency="0.95">
+        <param key="name" value="Charger park_17"/>
+    </chargingStation>
+</additional>

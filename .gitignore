@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+simulacao/*.alt.xml
+simulacao/viagens_temp.xml
+demanda_energia.csv
