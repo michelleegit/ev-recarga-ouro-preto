@@ -105,8 +105,6 @@ Os testes cobrem as partes que não dependem do SUMO:
 - o cálculo das métricas;
 - a geração do arquivo de postos.
 
-Os CSVs em `resultados/` são os originais do relatório. Rodando o código novamente, os cenários com 18 postos saem idênticos, porque foram refeitos com a versão final do código depois da correção do posto `park_16`. Os outros cenários foram gerados antes, com uma versão anterior, e hoje se reproduzem com pequenas diferenças: nos testes, o pico foi o mesmo e o fator de carga variou alguns centésimos.
-
 ## Estrutura
 
 ```
